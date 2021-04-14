@@ -4,6 +4,10 @@
 
 [:page_facing_up: Assignment](https://github.com/veerleprins/human-centered-design-2021/wiki/Assignment)
 
+[:bookmark_tabs: Desk Research]()
+
+[:man: User Scenario](https://github.com/veerleprins/human-centered-design-2021/wiki/User-Scenario)
+
 [:mag: Testing](https://github.com/veerleprins/human-centered-design-2021/wiki/Testing)
 
 [:books: Resources](https://github.com/veerleprins/human-centered-design-2021/wiki/Resources)
