@@ -15,4 +15,4 @@ _Marijn travels a lot by train, and he must indicate in advance which train he w
 
 ## Deliverable
 
-For Marijn I will deliver a website where he can plan his train journey without too much effort. I will use the Exclusive Design Principles so that this website is made specifically for him.
+For Marijn I will deliver a website where he can plan his train journey without too much effort. I will use the Exclusive Design Principles so that this website is made specifically with and for him.

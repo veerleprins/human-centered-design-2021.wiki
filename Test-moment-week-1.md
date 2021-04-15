@@ -1,6 +1,6 @@
-Before the first test moment took place, the group of 10 students who will design something for Marijn was divided into 2 groups of five. There were five students who worked on the first case (date picker) and five with the second case (Drag & Drop). I went to look at the date picker together with four other students.
+Before the first test moment took place, the group of 10 students who will design something with Marijn was divided into 2 groups of five. There were five students who worked on the first case (date picker) and five with the second case (Drag & Drop). I went to look at the date picker together with four other students.
 
-Before we could start testing, the case was considered together with the other four students and a number of questions arose that we would like to ask Marijn. After this I drew up a test plan myself to type out exactly what was tested and what the purpose was:
+Before we could start testing with Marijn, the case was considered together with the other four students and a number of questions arose that we would like to ask. After this I drew up a test plan myself to type out exactly what was tested and what the purpose was:
 
 ## Test plan
 
@@ -14,17 +14,17 @@ Thursday April 8, 2021
 
 ### Product
 
-An exclusive web design for Marijn Meijles
+An exclusive web design for and with Marijn Meijles.
 
 ### Purpose of the product
 
-Making a datepicker easier for Marijn
+Making a datepicker easier for Marijn.
 
 ### How we test
 
-- Via the online tool Whereby
-- Taking notes while Marijn is testing
-- Watch Marijn's screen
+- Via the online tool Whereby.
+- Taking notes while Marijn is testing.
+- Watch Marijn's screen.
 - Record the test, if possible.
 
 ### Purpose of the test
@@ -60,30 +60,29 @@ Below is an image for when the test link no longer works:
 
 ## Test Findings
 
-### Marijn's situation
-
-### General results
+### General notes
 
 - 44 years old.
 - Has two sons.
 - Lives in Velthoven (Eindhoven).
 - Is a developer with over 30 years of experience.
 - Works for a company in Amsterdam that provides meta-data to music streaming services.
-- Loves big noise music (metal).
+- Loves heavy noise music (metal).
 - Doesn't like many colors on the website - Prefers dark mode.
 - Loves to look up the edge cases in prototypes.
-- Have the Sticky Keys turned on in the accessibility settings.
+- Have the _Sticky Keys_ turned on in the accessibility settings.
 - Uses VIM code editor / code editor with VIM installed.
-- Does not use the tab key but only the left side of the keyboard (VIM shortcuts, space & enter).
+- Does not use the tab key but only the right side of the keyboard (VIM shortcuts, space & enter).
 - Also uses trackpad with his thumb.
 - The less he has to do on a website himself, the better.
 
-### Date picker results
+### Notes date picker
 
 - Travels (normally before Corona) to the office (Amsterdam) every day.
 - Uses NS travel assistance, which means that the train must be arranged at least 1 hour in advance.
 - When he travels elsewhere: He plans the night before.
 - It is not possible to book NS travel assistance more than two weeks in advance.
 - Problem at NS site: Typing in long words is not smooth (Amersfoort instead of Amsterdam).
+- Defaults is a good option for him.
 - Marijn finds it nonsense to fill in the year with travel planner.
 - Looks up edge case: Enter -1 for dates.
