@@ -22,7 +22,7 @@ Technical Chief Architect in Amsterdam
 
 ### About
 
-So Marijn works as a technical chief architect in Amsterdam and takes care of that the metadata for almost all music in the world is correct. As described in the case, Marijn is a real nerd: He is a coder with 30 years of experience, has a heavy music taste (metal) and prefers to always see dark mode screens. He also has a lot of humor and finds it great to be able to 'break' applications. Think of entering the wrong dates or traveling from, for example, Amsterdam CS station to Amsterdam CS station.
+So Marijn works as a technical chief architect in Amsterdam and takes care of the metadata for almost all music in the world is correct. As described in the case, Marijn is a real nerd: He is a coder with 30 years of experience, has a heavy music taste (metal) and prefers to always see dark mode screens. He also has a lot of humor and finds it great to be able to 'break' applications. Think of entering the wrong dates or traveling from, for example, Amsterdam CS station to Amsterdam CS station.
 
 The only point with Marijn: He has a motor disorder. This is a congenital disability as he said himself. Because of this he uses the internet differently than others: He only has one arm that he can use with which he uses both his trackpad and his keyboard. For this reason, he has _Sticky Keys_ enabled in the accessibility settings on his keyboard and uses the VI (M) shortcuts.
 
