@@ -10,6 +10,8 @@
 
 [:mag: Testing](https://github.com/veerleprins/human-centered-design-2021/wiki/Testing)
 
+[:heavy_check_mark: Learning Goals](https://github.com/veerleprins/human-centered-design-2021/wiki/Learning-Goals)
+
 [:bulb: Conclusion](https://github.com/veerleprins/human-centered-design-2021/wiki/Conclusion)
 
 [:books: Resources](https://github.com/veerleprins/human-centered-design-2021/wiki/Resources)
