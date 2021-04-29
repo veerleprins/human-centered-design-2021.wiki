@@ -1,0 +1,2 @@
+- skull. (z.d.). [Illustration]. FreeSVG. https://freesvg.org/search/
+- StackOverflow [cristian-ternus]. (2016, 20 augustus). Add event listener to dynamically created button [StackOverflow post]. StackOverflow. https://stackoverflow.com/questions/39049742/add-event-listener-to-dynamically-created-button
