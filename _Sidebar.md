@@ -6,6 +6,8 @@
 
 [:bust_in_silhouette: User Scenario](https://github.com/veerleprins/human-centered-design-2021/wiki/User-Scenario)
 
+[:sparkles: Exclusive Design Principles](https://github.com/veerleprins/human-centered-design-2021/wiki/Exclusive-Design-Principles)
+
 [:mag: Testing](https://github.com/veerleprins/human-centered-design-2021/wiki/Testing)
 
 [:books: Resources](https://github.com/veerleprins/human-centered-design-2021/wiki/Resources)
