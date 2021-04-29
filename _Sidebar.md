@@ -10,4 +10,6 @@
 
 [:mag: Testing](https://github.com/veerleprins/human-centered-design-2021/wiki/Testing)
 
+[:bulb: Conclusion](https://github.com/veerleprins/human-centered-design-2021/wiki/Conclusion)
+
 [:books: Resources](https://github.com/veerleprins/human-centered-design-2021/wiki/Resources)
