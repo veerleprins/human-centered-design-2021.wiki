@@ -22,7 +22,7 @@ Since my prototype didn't work quite the way I wanted in test 2 (the image relat
 
 ### Add Nonsense
 
-I haven't really thought about this yet.
+I was suddenly thinking of certain keys that Marijn could use to play an electric guitar himself. I'm just not quite sure about this yet ...
 
 ## Test plan
 
@@ -65,7 +65,13 @@ Making a datepicker easier and fun to use for Marijn.
 
 For testing I put a prototype online under the following link: [Live Demo: Prototype - Version 3](https://human-centered-design-veerleprins.netlify.app/)
 
+Here is an image of the prototype:
+
+<img width="972" alt="Screenshot of the prototype version 3" src="https://user-images.githubusercontent.com/35265583/116667496-8cf83080-a99c-11eb-85d6-31fc3b25351a.png">
+
 ## Test Findings
+
+![Screenshot 2021-04-22 at 16 37 40](https://user-images.githubusercontent.com/35265583/116667642-b5802a80-a99c-11eb-80f0-2755457bf000.png)
 
 ### All the Notes
 

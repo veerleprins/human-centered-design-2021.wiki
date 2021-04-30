@@ -53,9 +53,10 @@ Making a datepicker easier for Marijn.
 
 ### Explanation testing
 
-In this test we give Marijn the [test link](https://zealous-wilson-18e6e6.netlify.app/) (hosted by Johan) in which various data input forms can be seen. This does not yet show a 'flow', but more to determine what works and what does not work for Marijn.
+In this test we give Marijn the [test link](https://hcd-veerleprins.netlify.app/prototype-1/prototype-1.html) (Created with Lars, Johan, Chazz, Rowin etc.) in which various data input forms can be seen. This does not yet show a 'flow', but more to determine what works and what does not work for Marijn.
 
 Below is an image for when the test link no longer works:
+
 ![Screenshot of the first test prototype for Marijn.](https://user-images.githubusercontent.com/35265583/114768053-b2642800-9d68-11eb-8821-fae268099b50.png)
 
 ## Test Findings
@@ -82,7 +83,7 @@ Below is an image for when the test link no longer works:
 - Uses NS travel assistance, which means that the train must be arranged at least 1 hour in advance.
 - When he travels elsewhere: He plans the night before.
 - It is not possible to book NS travel assistance more than two weeks in advance.
-- Problem at NS site: Typing in long words is not smooth (Amersfoort instead of Amsterdam).
+- Problem at NS site: Typing in long words & clicking specific station is not smooth (Amersfoort instead of Amsterdam).
 - Defaults is a good option for him.
 - Marijn finds it nonsense to fill in the year with travel planner.
 - Looks up edge case: Enter -1 for dates.
