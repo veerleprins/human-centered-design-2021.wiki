@@ -15,3 +15,5 @@ During the test moments I tried to listen as closely as possible to what Marijn 
 ### Learn how to test & how to apply feedback to improve the design
 
 While performing the tests, I noticed that I find testing (and especially remote testing) extremely difficult. In addition, I am really a perfectionist myself and I also find it difficult to have something that is 'unfinished' tested. I ran into this a bit. As I said above, I did try to listen to what Marijn said as best I could. Both during Marijn testing my prototype and when he was testing the prototypes of the other students. I have obtained a lot of feedback and insights from this that I have tried to apply in the design as well as possible.
+
+<img width="1069" alt="Screenshot 2021-04-30 at 10 16 39" src="https://user-images.githubusercontent.com/35265583/116668053-36d7bd00-a99d-11eb-90b6-74fbe2790fcb.png">

@@ -59,7 +59,7 @@ Making a datepicker easier and fun to use for Marijn.
 
 For testing I put a prototype online under the following link: [Live Demo: Prototype - Version 2.1](https://hcd-veerleprins.netlify.app/prototype-2/version-1.html) && [Live Demo: Prototype - Version 2.2](https://hcd-veerleprins.netlify.app/prototype-2/version-2.html)
 
-Here is an image of the test:
+Here is an image of the prototype:
 
 <img width="974" alt="Screenshot of the second prototype" src="https://user-images.githubusercontent.com/35265583/116667246-44407780-a99c-11eb-8a8d-6f4c05200a2a.png">
 
